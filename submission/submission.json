@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "title": "Starting submission: rung 0, no checked Lean progress",
+  "title": "Rung 3: P ≠ NP iff SAT lies in no DTIME(n^k + k)",
   "claims": [
-    "This submission declares rung 0 of the P ≠ NP Lean proof ladder: it contains no Lean file and claims no checked Lean progress toward PEqualNP.Library.P ≠ PEqualNP.Library.NP."
+    "This submission declares rung 3 of the P ≠ NP Lean proof ladder. The file lean/PEqualNP/Outside/P_ne_NP_iff_SAT_not_mem_DTIME.lean proves the theorem PEqualNP.Outside.P_ne_NP_iff_SAT_not_mem_DTIME with exactly the statement `PEqualNP.Library.P ≠ PEqualNP.Library.NP ↔ ∀ k : ℕ, PEqualNP.Search.SAT ∉ PEqualNP.Library.DTIME (fun n : ℕ => n ^ k + k)`, read against Mathlib and the pinned PEqualNP definitions (brilliant-hq/pequalnp-proofs at 364123c9dcfa1899438ad3b87670bb55f7c3ddae, Lean v4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842), using only the reference library theorems PEqualNP.Library.L004, PEqualNP.Library.L018 and PEqualNP.Library.L031, with no sorry, no added axiom and only the axioms propext, Classical.choice and Quot.sound. It does not claim P ≠ NP or any SAT lower bound."
   ],
   "experiments": [
     {
@@ -25,7 +25,7 @@
       },
       "initial_inputs": [
         {
-          "theorem": "none"
+          "theorem": "PEqualNP.Outside.P_ne_NP_iff_SAT_not_mem_DTIME"
         }
       ]
     }
@@ -34,9 +34,9 @@
     {
       "check": "ladder_gate",
       "inputs": {
-        "rung": 0,
-        "theorem": "none",
-        "statement": "none"
+        "rung": 3,
+        "theorem": "PEqualNP.Outside.P_ne_NP_iff_SAT_not_mem_DTIME",
+        "statement": "PEqualNP.Library.P ≠ PEqualNP.Library.NP ↔ ∀ k : ℕ, PEqualNP.Search.SAT ∉ PEqualNP.Library.DTIME (fun n : ℕ => n ^ k + k)"
       }
     }
   ]
